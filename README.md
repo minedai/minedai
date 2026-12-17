@@ -1,2 +1,2 @@
 <p align=center> https://fluffle.cc/itsmygo
-<p align=center> <img src="https://i.pinimg.com/736x/31/b1/a9/31b1a923c5ebeec9453315526f2e3245.jpg">
+<p align=center> <img src="https://media.tenor.com/auOMlWsXA3kAAAAi/luka-double-lariat.gif">
