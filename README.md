@@ -1,2 +1,2 @@
 <p align=center> https://fluffle.cc/itsmygo
-<p align=center> <img src="https://tenor.com/en-GB/view/pareo-bandori-gif-19132291">
+<p align=center> <img src="https://media.tenor.com/9ItVCy_gX0sAAAAj/pareo-bandori.gif">
